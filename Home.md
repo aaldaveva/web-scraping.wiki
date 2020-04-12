@@ -1,7 +1,9 @@
 <H1>GitHub de la práctica Web Scraping de la asignatura Tipología y Ciclo de Vida de los Datos del Master en Data Science</br></br></H1>
 <p><h2>Autores:  </h2></p>
-          <b>Xus Garcia de la Vega Matas</b> &nbsp; github: https://github.com/xusgvm</br>
-          <b>Anddy Aldave Valle</b> &nbsp;github: https://github.com/aaldaveva</p>
+
+### Xus Garcia de la Vega Matas &nbsp; github: https://github.com/xusgvm
+
+### Anddy Aldave Valle &nbsp;github: https://github.com/aaldaveva</p>
 
 El objetivo de la práctica consiste en la extracción de las clasificaciones de equipos de fútbol profesional en todas las ligas europeas 
 
